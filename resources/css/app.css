@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.promo-banner {
+  background-color: #111;
+  background-image: url('/path-to-your-laptop-image.jpg'); /* Replace with your actual image path */
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.promo-title {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.promo-discount {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+.promo-button {
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.promo-button:hover {
+  background-color: #ffcc00;
+  color: #111;
+}
